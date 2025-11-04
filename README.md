@@ -1,4 +1,4 @@
-# 🔍 Nessus Vulnerability Scanner — Overview
+# 🔍 Nessus Vulnerability Scanner
 
 **Nessus** is a comprehensive vulnerability assessment platform developed by Tenable, designed to identify security weaknesses, configuration issues, and potential threats within systems and networks. It is widely recognized in the cybersecurity industry for its accuracy, efficiency, and broad coverage of known vulnerabilities.
 
